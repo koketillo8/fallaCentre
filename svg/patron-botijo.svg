@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="260"
+     height="260"
+     viewBox="0 0 260 260">
+
+<style>
+
+.botijo{
+fill:none;
+stroke:#060F97;
+stroke-width:2;
+stroke-linecap:round;
+stroke-linejoin:round;
+opacity:.045;
+}
+
+.detalle{
+fill:none;
+stroke:#D4AF37;
+stroke-width:1.5;
+opacity:.05;
+}
+
+</style>
+
+<!-- BOTIJO -->
+
+<g transform="translate(50 45)">
+
+    <!-- Cuerpo -->
+
+    <path class="botijo"
+          d="
+          M55 30
+          C35 30 22 48 22 80
+          C22 118 42 145 80 145
+          C118 145 138 118 138 80
+          C138 48 125 30 105 30
+          Z"/>
+
+    <!-- Cuello -->
+
+    <path class="botijo"
+          d="
+          M58 30
+          C58 8 102 8 102 30"/>
+
+    <!-- Boca -->
+
+    <ellipse class="botijo"
+             cx="80"
+             cy="18"
+             rx="12"
+             ry="5"/>
+
+    <!-- Asa izquierda -->
+
+    <path class="botijo"
+          d="
+          M30 55
+          C5 58
+          5 102
+          32 105"/>
+
+    <!-- Asa derecha -->
+
+    <path class="botijo"
+          d="
+          M130 55
+          C155 58
+          155 102
+          128 105"/>
+
+    <!-- Pitorro -->
+
+    <path class="botijo"
+          d="
+          M138 70
+          L165 62
+          L138 82"/>
+
+    <!-- Decoración central (las tres M simplificadas) -->
+
+    <path class="detalle"
+          d="
+          M58 72
+          L65 98
+          L72 72
+          L79 98
+          L86 72"/>
+
+    <path class="detalle"
+          d="
+          M75 72
+          L82 98
+          L89 72
+          L96 98
+          L103 72"/>
+
+</g>
+
+<!-- ROMBOS CERÁMICOS -->
+
+<polygon class="detalle"
+points="205,40 214,49 205,58 196,49"/>
+
+<polygon class="detalle"
+points="55,210 64,219 55,228 46,219"/>
+
+<polygon class="detalle"
+points="210,205 219,214 210,223 201,214"/>
+
+<polygon class="detalle"
+points="45,45 54,54 45,63 36,54"/>
+
+</svg>
