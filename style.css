@@ -311,12 +311,15 @@ section {
 ==================================================*/
 .eventos-slider {
     display: flex;
+    flex-direction: column;
     justify-content: center;
+    align-items: center;
 }
 
 .evento-activo {
     position: relative;
     overflow: hidden;
+   
 }
 
 .evento-activo:hover {
@@ -404,7 +407,35 @@ transition: 0.25s;
      display: inline-block;
      font-weight: 900;
 }
+.timeline-eventos{
+    display: flex;
+    gap: 12px;
+    list-style: none;
+    padding: 0;
+    margin-top: 24px;
+}
+.timeline-eventos li{
+    height: 12px;
+    width: 12px;
+    border-radius: 50%;
+    background-color: var(--dorado);
+    position:relative;
+}
 
+.timeline-eventos li::after{
+    content: "";
+    position: absolute;
+    left:12px;
+    background-color: rgba(212,175,55,.4);
+    height: 2px;
+    width: 22px;
+    top: 50%;
+    transform: translateY(-50%);
+    display:block;
+} 
+.timeline-eventos li:last-child::after{
+    display:none;
+}
 
 /*==================================================
                 RESPONSIVE
